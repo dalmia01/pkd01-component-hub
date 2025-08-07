@@ -1,0 +1,45 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Vite
+dist/
+.vite/
+
+# TypeScript
+*.tsbuildinfo
+
+# Storybook
+storybook-static/
+.out/
+
+# Testing
+coverage/
+*.test.ts
+*.test.tsx
+
+# Editor & OS
+.DS_Store
+.env*
+.vscode/
+.idea/
+*.swp
+
+# Optional cache
+.cache/
+.eslintcache
+
+# Logs
+*.log
+
+# Output
+*.tgz
+
+# Git hooks (optional)
+.husky/
+
+# Generated typings
+types/
